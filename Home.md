@@ -1,1 +1,14 @@
 # Welcome to the BCI_API wiki!
+### This is the official repository for the BCI API project, which is aimed at developing tools for easy construction of psychophysical experiments that combine different software and measuring instruments.
+
+***
+## What you'll learn in this Wiki
+* How to run and configure a server built for handling many transmitters and receivers.
+* How to build a custom experiment using different instruments and coding languages such as:
+    * Python
+    * Matlab
+    * Unity
+    * EEG
+    * Eye Tracking Equipment
+
+    and more!
