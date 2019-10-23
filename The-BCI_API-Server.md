@@ -63,4 +63,19 @@ the following output:
 Which states the usage of this command, all subcommands that can be used and their
 description.
 
+** Note: the server's users interface supports command auto completion!** You can press ‘TAB’ at any
+point to get suggestions for auto completion:
+
+![](https://i.ibb.co/7WgjDGH/server-tab.png)
+
+Whenever there is only a single valid suggestion, the keyword would be completed
+automatically.
+
+The auto completer also provides hints and is versatile in the types of completions it can
+perform. For example:
+
+![](https://i.ibb.co/Yh3XYBD/expecting-path.png)
+
+** Add explanation on list of commands!**
+
 ## Creating configuration files for your experiment
