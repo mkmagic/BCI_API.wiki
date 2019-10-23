@@ -63,7 +63,7 @@ the following output:
 Which states the usage of this command, all subcommands that can be used and their
 description.
 
-** Note: the server's user interface supports command auto completion!** You can press `TAB` at any
+**Note: the server's user interface supports command auto completion!** You can press `TAB` at any
 point to get suggestions for auto completion:
 
 ![](https://i.ibb.co/7WgjDGH/server-tab.png)
@@ -76,7 +76,7 @@ perform. For example:
 
 ![](https://i.ibb.co/Yh3XYBD/expecting-path.png)
 
-** Add explanation on list of commands!**
+**Add explanation on list of commands!**
 
 ## Creating configuration files for your experiment
 The server's interface can execute commands directly from a file, this is what the `.read` command
