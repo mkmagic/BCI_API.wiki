@@ -1,6 +1,8 @@
 # Creating a custom communication server for your experiment
 In order to build an experiment that combines various measuring instruments and different software, communication paths between the components need to be set up and allow for fast and safe data transfer. In order to achieve that, you can use the custom Server API that will allow you to construct and manage communication paths between components with ease.
 
+Credit for creating the server goes to **Lotan Levy** and **Yoav Hayun** under the supervision of **Mrs. Hadar Levi Aharoni** from the Hebrew University of Jerusalem.
+
 ## Starting up the server
 Starting up the server is extremely straightforward. 
 First, Clone the **BCI_API** repository onto your machine. Then, using a terminal or command prompt, navigate to the path where you have cloned the repository into. Navigate to the folder named **Server** and then type **run** into the terminal and press enter. The server will run and you will be presented with its personal API.
@@ -11,3 +13,16 @@ First, Clone the **BCI_API** repository onto your machine. Then, using a termina
 1. Make sure you navigated to the correct path! **BCI_API\Server**
 2. Make sure you have a version of Python 3 installed on the machine and that it appears in the PATH system variable so that command prompt can access it.
 3. If you get an error message regarding a missing package, use **pip install package_name** to install it.
+
+## Setting up communication paths
+First, you will need to figure out the components used in the experiment.
+Components consist of measuring devices, software components that process or create
+data, a game environment that interacts with the subject, etc.
+
+You then must plan how the data should between the components, and define that flow in a
+simple configuration file. The configuration file defines communication paths between the
+components. One component **creates data**, and other components are **client of that data**.
+You can imaging a communication path as a way for a component to broadcast data to
+other components like a radio station.
+
+![](https://i.ibb.co/D8TpFzb/communication-paths-server.png)
