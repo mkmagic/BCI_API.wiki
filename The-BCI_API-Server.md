@@ -40,7 +40,7 @@ to a subject, while tracking the subject’s eye focus on the screen and his bra
 
 ![](https://i.ibb.co/h7pHL01/colors-experiment.png)
 
-After you have planned the flow of your experiment, you can use the [server's API](#The-API-of-the-server) to define the various communication paths or, alternatively, you can create a [configuration file](#Creating-configuration-files-for your-experiment) for your experiment with commands the server's API recognizes and have the server execute all commands from the file, to reduce typing time and redundancy. We will explore both options.
+After you have planned the flow of your experiment, you can use the [server's API](#The-API-of-the-server) to define the various communication paths or, alternatively, you can create a [configuration file](#Creating-configuration-files-for-your-experiment) for your experiment with commands the server's API recognizes and have the server execute all commands from the file, to reduce typing time and redundancy. We will explore both options.
 
 ## The API of the server
 
