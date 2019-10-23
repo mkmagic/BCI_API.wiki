@@ -28,4 +28,4 @@ other components like a radio station.
 ![](https://i.ibb.co/D8TpFzb/communication-paths-server.png)
 
 The server provides a simple, socket based, API for sending or receiving data. Using a
-socket based API allows the server to work with a very wide range of components. In addition to that, the BCI_API repository includes files for easy integration with common researchers
+socket based API allows the server to work with a very wide range of components. In addition to that, the BCI_API repository includes files for easy integration with common programming languages used to construct psychophysical experiments - Python, Matlab, and Unity. More on that can be read on the pages regarding integration with [[Python|Integration with Python]], [[Matlab|Integration with Matlab]], and [[Unity|Integration with Unity]].
