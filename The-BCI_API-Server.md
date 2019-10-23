@@ -7,5 +7,5 @@ First, Clone the **BCI_API** repository onto your machine. Then, using a termina
 
 # Troubleshooting
 1. Make sure you navigated to the correct path! **BCI_API\Server**
-2. Make sure you have a version of Python 3 installed on the machine and appears in the PATH system variable so that command prompt can access it.
+2. Make sure you have a version of Python 3 installed on the machine and that it appears in the PATH system variable so that command prompt can access it.
 3. If you get an error message regarding a missing package, use **pip install package_name** to install it.
