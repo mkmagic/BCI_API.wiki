@@ -79,7 +79,7 @@ perform. For example:
 ** Add explanation on list of commands!**
 
 ## Creating configuration files for your experiment
-the server's interface can execute commands directly from a file, this is what the `.read` command
+The server's interface can execute commands directly from a file, this is what the `.read` command
 does. This way you have the ability to write whatever recurring commands you need for the
 experiment into a file to be executed whenever needed. In addition, This allows for the creation of a configuration file where each argument (i.e. component) is defined in a single line of code, which makes input validation and documentation uncomplicated.
 
