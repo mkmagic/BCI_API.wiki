@@ -1,7 +1,11 @@
 # Creating a custom communication server for your experiment
 In order to build an experiment that combines various measuring instruments and different software, communication paths between the components need to be set up and allow for fast and safe data transfer. In order to achieve that, you can use the custom Server API that will allow you to construct and manage communication paths between components with ease.
 
-Credit for creating the server goes to **Lotan Levy** and **Yoav Hayun** under the supervision of **Mrs. Hadar Levi Aharoni** from the Hebrew University of Jerusalem.
+Credit for creating the server and contributing to this documentation goes to **Lotan Levy** and **Yoav Hayun** under the supervision of **Mrs. Hadar Levi Aharoni** from the Hebrew University of Jerusalem.
+
+## Table of contents
+* [Starting up the server](#Starting-up-the-server)
+* [Planning the server flow](#Planning-the-server-flow)
 
 ## Starting up the server
 Starting up the server is extremely straightforward. 
@@ -14,7 +18,7 @@ First, Clone the **BCI_API** repository onto your machine. Then, using a termina
 2. Make sure you have a version of Python 3 installed on the machine and that it appears in the PATH system variable so that command prompt can access it.
 3. If you get an error message regarding a missing package, use **pip install package_name** to install it.
 
-## Setting up communication paths
+## Planning the server flow
 First, you will need to figure out the components used in the experiment.
 Components consist of measuring devices, software components that process or create
 data, a game environment that interacts with the subject, etc.
@@ -29,3 +33,9 @@ other components like a radio station.
 
 The server provides a simple, socket based, API for sending or receiving data. Using a
 socket based API allows the server to work with a very wide range of components. In addition to that, the BCI_API repository includes files for easy integration with common programming languages used to construct psychophysical experiments - Python, Matlab, and Unity. More on that can be read on the pages regarding integration with [[Python|Integration with Python]], [[Matlab|Integration with Matlab]], and [[Unity|Integration with Unity]].
+
+For example, let's imagine you wanted to construct an experiment that tests whether or not different shapes and colors
+attract different attention from people. This experiment displays shapes of different colors
+to a subject, while tracking the subject’s eye focus on the screen and his brain activity. Planning the flow between the different components in the experiment might look something like this - 
+
+![](https://i.ibb.co/h7pHL01/colors-experiment.png)
