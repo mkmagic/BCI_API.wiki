@@ -54,7 +54,7 @@ The interface provides the following output when the program starts:
 As you can see, the server presents you with instructions on how to exit the program, and some other useful
 commands.
 
-**Note: at any time you can add the flag ′ − h′ to any command, to get documentation on the current
+**Note: at any time you can add the flag `− h` to any command, to get documentation on the current
 command being typed.** For example, When adding the flag to the ′server′ command, we get
 the following output:
 
@@ -63,7 +63,7 @@ the following output:
 Which states the usage of this command, all subcommands that can be used and their
 description.
 
-** Note: the server's user interface supports command auto completion!** You can press ‘TAB’ at any
+** Note: the server's user interface supports command auto completion!** You can press `TAB` at any
 point to get suggestions for auto completion:
 
 ![](https://i.ibb.co/7WgjDGH/server-tab.png)
