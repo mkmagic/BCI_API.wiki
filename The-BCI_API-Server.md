@@ -26,3 +26,6 @@ You can imaging a communication path as a way for a component to broadcast data 
 other components like a radio station.
 
 ![](https://i.ibb.co/D8TpFzb/communication-paths-server.png)
+
+The server provides a simple, socket based, API for sending or receiving data. Using a
+socket based API allows the server to work with a very wide range of components. In addition to that, the BCI_API repository includes 
