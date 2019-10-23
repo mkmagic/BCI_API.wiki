@@ -3,7 +3,7 @@ In order to build an experiment that combines various measuring instruments and 
 
 # Starting up the server
 Starting up the server is extremely straightforward. 
-First, Clone the **BCI_API** repository onto your machine. Then, using a terminal or command prompt, navigate to the path where you have cloned the repository into. Navigate to the folder named **Server** and then type **Run** into the terminal and press enter. The server will run and you will be presented with its API.
+First, Clone the **BCI_API** repository onto your machine. Then, using a terminal or command prompt, navigate to the path where you have cloned the repository into. Navigate to the folder named **Server** and then type **run** into the terminal and press enter. The server will run and you will be presented with its personal API.
 
 # Troubleshooting
 1. Make sure you navigated to the correct path! **BCI_API\Server**
