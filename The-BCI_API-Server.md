@@ -5,7 +5,7 @@ Credit for creating the server and contributing to this documentation goes to **
 
 ## Table of contents
 * [Starting up the server](#Starting-up-the-server)
-* [Planning the server flow](#Planning-the-server-flow)
+* [Planning the flow of the experiment](#Planning-the-flow-of-the-experiment)
 * [The user interface](#The-user-interface)
 * [Creating configuration files for your experiment](#Creating-configuration-files-for-your-experiment)
 
@@ -20,7 +20,7 @@ First, Clone the **BCI_API** repository onto your machine. Then, using a termina
 2. Make sure you have a version of Python 3 installed on the machine and that it appears in the PATH system variable so that command prompt can access it.
 3. If you get an error message regarding a missing package, use **pip install package_name** to install it.
 
-## Planning the server flow
+## Planning the flow of the experiment
 First, you will need to figure out the components used in the experiment.
 Components consist of measuring devices, software components that process or create
 data, a game environment that interacts with the subject, etc.
