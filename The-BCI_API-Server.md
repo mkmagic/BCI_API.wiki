@@ -6,6 +6,8 @@ Credit for creating the server and contributing to this documentation goes to **
 ## Table of contents
 * [Starting up the server](#Starting-up-the-server)
 * [Planning the server flow](#Planning-the-server-flow)
+* [The user interface](#The-user-interface)
+* [Creating configuration files for your experiment](#Creating-configuration-files-for-your-experiment)
 
 ## Starting up the server
 Starting up the server is extremely straightforward. 
@@ -40,9 +42,25 @@ to a subject, while tracking the subject’s eye focus on the screen and his bra
 
 ![](https://i.ibb.co/h7pHL01/colors-experiment.png)
 
-After you have planned the flow of your experiment, you can use the [server's API](#The-API-of-the-server) to define the various communication paths or, alternatively, you can create a [configuration file](#Creating-configuration-files-for-your-experiment) for your experiment with commands the server's API recognizes and have the server execute all commands from the file, to reduce typing time and redundancy. We will explore both options.
+After you have planned the flow of your experiment, you can use the [server's users interface](#The-API-of-the-server) to define the various communication paths or, alternatively, you can create a [configuration file](#Creating-configuration-files-for-your-experiment) for your experiment with commands the server's UI recognizes and have the server execute all commands from the file, to reduce typing time and redundancy. We will explore both options.
 
-## The API of the server
+## The user interface
+**The server operates on a command line based user interface.**
 
+The interface provides the following output when the program starts:
+
+![](https://i.ibb.co/rpM8FvB/server-run.png)
+
+As you can see, the server presents you with instructions on how to exit the program, and some other useful
+commands.
+
+**Note: at any time you can add the flag ′ − h′ to any command, to get documentation on the current
+command being typed.** For example, When adding the flag to the ′server′ command, we get
+the following output:
+
+![](https://i.ibb.co/MCNjwFt/server-h.png)
+
+Which states the usage of this command, all subcommands that can be used and their
+description.
 
 ## Creating configuration files for your experiment
