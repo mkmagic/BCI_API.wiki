@@ -14,4 +14,4 @@
     and more!
 
 ## The BCI_API Server
-To view the page on how to set up and customize a personal server for your experiment using the BCI_API Server, [[click here.|The BCI_API Server]]
+To learn how you can set up and customize a personal server for your experiment using the BCI_API Server, [[click here.|The BCI_API Server]]
