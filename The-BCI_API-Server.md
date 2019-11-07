@@ -12,8 +12,7 @@ Credit for creating the server and contributing to this documentation goes to **
 ## Requirements
 
 ## Starting up the server
-Starting up the server is extremely straightforward. 
-First, Clone the **BCI_API** repository onto your machine. Then, using a terminal or command prompt, navigate to the path where you have cloned the repository into. Navigate to the folder named **Server** and then type **run** into the terminal and press enter. The server will run and you will be presented with its personal API.
+Start by cloning the **BCI_API** repository onto your machine. Then, using a terminal or command prompt, navigate to the path where you have cloned the repository into. Navigate to the folder named **Server** and then type **run** into the terminal and press enter. The server will run and you will be presented with its personal API.
 
 ![](https://i.ibb.co/rpM8FvB/server-run.png)
 
