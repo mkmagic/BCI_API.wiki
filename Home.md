@@ -3,7 +3,7 @@
 
 ***
 ## What you'll learn in this Wiki
-* How to run and configure a server built for handling many transmitters and receivers.
+* How to run and configure a server built for handling many transmitters and receivers. (define)
 * How to build a custom experiment using different instruments and coding languages such as:
     * Python
     * Matlab
