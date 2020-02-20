@@ -27,7 +27,8 @@ If all the required packages are installed the server will run and you will be p
 1. Make sure you navigated to the correct path! **BCI_API\Server**
 2. Make sure you have a version of Python 3 installed on your machine and that it appears in the PATH system variable so that command prompt can access it.
 3. If you get an error message regarding a missing package, use **pip install package_name** to install it.
-4. If you manage to run the server but you see some gibberish and not the output and prompt as in the image above then install PyCharm and open the BCI_API project. Then navigate to the directory BCI_API\Server\ and run the file Server.py (using the options and not via the 'Terminal').
+4. If you manage to run the server but you see some gibberish as in the image below and not the output and prompt as in the image above then install PyCharm and open the BCI_API project. Then navigate to the directory BCI_API\Server\ and run the file Server.py (using the options and not via the 'Terminal').
+![](https://i.ibb.co/7C7YcfJ/Server-gibberish.png)
 
 ## Planning the flow of the experiment
 First, you will need to figure out the components used in the experiment.
