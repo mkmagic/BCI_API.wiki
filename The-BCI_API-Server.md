@@ -4,6 +4,7 @@ In order to build an experiment that combines various measuring instruments and 
 Credit for creating the server and contributing to this documentation goes to **Lotan Levy** and **Yoav Hayun** under the supervision of **Hadar Levi Aharoni** from the Hebrew University of Jerusalem.
 
 ## Table of contents
+* [Requirements](#Requirements)
 * [Starting up the server](#Starting-up-the-server)
 * [Planning the flow of the experiment](#Planning-the-flow-of-the-experiment)
 * [The user interface](#The-user-interface)
