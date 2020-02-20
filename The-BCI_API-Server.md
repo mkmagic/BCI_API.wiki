@@ -18,7 +18,8 @@ If you install Python now, tick the 'Add to PATH' option:
 ## Starting up the server
 Start by cloning the **BCI_API** repository onto your machine. Then, using a terminal or command prompt, navigate to the path where you have cloned the repository into. Navigate to the folder named **Server** and then type **run** into the terminal and press enter. 
 At this point there might be errors due to missing packages. In that case install them and then try to run the server again.
-The server will run and you will be presented with its personal API.
+
+If all the required packages are installed the server will run and you will be presented with its API.
 
 ![](https://i.ibb.co/rpM8FvB/server-run.png)
 
