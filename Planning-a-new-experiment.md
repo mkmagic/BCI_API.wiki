@@ -21,3 +21,14 @@ to a subject, while tracking the subject’s eye focus on the screen and his bra
 ![](https://i.ibb.co/h7pHL01/colors-experiment.png)
 
 After you have planned the flow of your experiment, you can use the [server's users interface](#The-user-interface) to define the various communication paths or, alternatively, you can create a [configuration file](#Creating-configuration-files-for-your-experiment) for your experiment with commands the server's UI recognizes and have the server execute all commands from the file, to reduce typing time and redundancy. We will explore both options.
+
+## Creating configuration files for your experiment
+The server's interface can execute commands directly from a file, this is what the `.read` command
+does. This way you have the ability to write whatever recurring commands you need for the
+experiment into a file to be executed whenever needed. In addition, This allows for the creation of a configuration file where each argument (i.e. component) is defined in a single line of code, which makes input validation and documentation uncomplicated.
+
+To create a configuration file, simply type each command to be executed by the server on a separate line in a text file. You then must save the file with a **.config** extension at the end of it's name. When you want to execute the commands from the configuration file, feed the `.read` command the path of the configuration file and run the command, as shown here - 
+
+![](https://i.ibb.co/LxR3B77/config.png)
+
+Which will run the commands that appear in _CarGame.config_.
