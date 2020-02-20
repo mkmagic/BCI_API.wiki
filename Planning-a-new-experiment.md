@@ -20,7 +20,7 @@ to a subject, while tracking the subject’s eye focus on the screen and his bra
 
 ![](https://i.ibb.co/h7pHL01/colors-experiment.png)
 
-After you have planned the flow of your experiment, you can use the [server's users interface](#The-user-interface) to define the various communication paths or, alternatively, you can create a [configuration file](#Creating-configuration-files-for-your-experiment) for your experiment with commands the server's UI recognizes and have the server execute all commands from the file, to reduce typing time and redundancy. We will explore both options.
+After you have planned the flow of your experiment, you can use the [server's users interface](#The-user-interface) to define the various communication paths or, alternatively, you can create a [configuration file](|The BCI_API Server#Creating-configuration-files-for-your-experiment) for your experiment with commands the server's UI recognizes and have the server execute all commands from the file, to reduce typing time and redundancy. We will explore both options.
 
 ## Creating configuration files for your experiment
 The server's interface can execute commands directly from a file, this is what the `.read` command
