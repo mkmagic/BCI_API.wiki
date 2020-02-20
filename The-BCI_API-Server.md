@@ -13,6 +13,7 @@ Credit for creating the server and contributing to this documentation goes to **
 ## Requirements
 1. You'll need a version of Python 3 installed on your machine (the server was tested with 3.5, 3.6 and 3.7 but any version of Python 3 should be fine). Make sure it appears in the PATH system variable so that command prompt can access it.
 [Python installation](https://figshare.com/s/c64d4ee4339dd1b3802d)
+![Python_install](https://figshare.com/s/c64d4ee4339dd1b3802d)
 
 ## Starting up the server
 Start by cloning the **BCI_API** repository onto your machine. Then, using a terminal or command prompt, navigate to the path where you have cloned the repository into. Navigate to the folder named **Server** and then type **run** into the terminal and press enter. The server will run and you will be presented with its personal API.
