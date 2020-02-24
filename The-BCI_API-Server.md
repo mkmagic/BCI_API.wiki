@@ -26,7 +26,8 @@ If all the required packages are installed the server will run and you will be p
 1. Make sure you navigated to the correct path! **BCI_API\Server**
 2. Make sure you have a version of Python 3 installed on your machine and that it appears in the PATH system variable so that command prompt can access it.
 3. If you get an error message regarding a missing package, use **pip install package_name** to install it.
-4. If you manage to run the server but instead of being presented with the API shown above you see some gibberish being outputted to the screen as in the image below, go to this page for a solution:  
+4. If you manage to run the server but instead of being presented with the API shown above you see some gibberish being outputted to the screen as in the image below, go to this page for a solution: [[Troubleshooting server displaying gibberish]]
+
 ![](https://i.ibb.co/7C7YcfJ/Server-gibberish.png)
 
 ## The user interface
