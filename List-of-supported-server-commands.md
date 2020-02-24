@@ -27,7 +27,7 @@ The component command is the sole command that allows you to define the structur
 Running the component command is going to create a **Component** object, that has the following attributes:
 * It is either a **Transmitter** or a **Receiver**.
 * It is ascribed to a **Communication Path**.
-* It is set to to listen for a connection on a specific *Port*.
+* It is set to to listen for a connection on a specific **Port**.
 * It has a network protocol set - either **TCP** or **UDP**.
 
 ```
