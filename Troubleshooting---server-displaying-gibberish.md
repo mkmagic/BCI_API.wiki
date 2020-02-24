@@ -2,7 +2,7 @@ If you run the server and get an output that looks like in this image, simply fo
 
 ![](https://i.ibb.co/7C7YcfJ/Server-gibberish.png)
 
-This will install the **Ansicon** package that handles presentation of ANSI characters in the CMD terminal. 
+These steps will install the **Ansicon** package that handles presentation of ANSI characters in the CMD terminal. 
 1. [Download ansicon](http://adoxa.altervista.org/ansicon/) (Or alternatively, clone the [ansicon repository](https://github.com/adoxa/ansicon) directly).
 2. Unzip the files to a permanent location. One such place could be inside BCI_API\Server - create a new folder called ansicon.
 3. Open CMD and navigate to the path where you have unzipped the files. Depending on the type of your machine (32 bit or 64 bit), navigate to x86 or x64, respectively. 
