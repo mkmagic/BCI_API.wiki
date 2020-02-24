@@ -14,4 +14,6 @@ C:\BCI_API\Server\ansicon> cd x64
 ```cmd
 C:\BCI_API\Server\ansicon\x64> ansicon -i
 ```
-5. You can now repeat the stages mentioned above in [[Starting up the server|The BCI_API Server#Starting-up-the-server]] and the server should run without displaying gibberish.
+5. You can now repeat the stages mentioned above in [[Starting up the server|The BCI_API Server#Starting-up-the-server]] and the server should display the correct output:
+
+![](https://i.ibb.co/rpM8FvB/server-run.png)
