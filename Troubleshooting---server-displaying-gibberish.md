@@ -1,4 +1,4 @@
-If you run the server and get an output that looks like in this image below, simply follow the steps below.
+If you run the server and get an output that looks like in this image, simply follow the steps below.
 
 ![](https://i.ibb.co/7C7YcfJ/Server-gibberish.png)
 
