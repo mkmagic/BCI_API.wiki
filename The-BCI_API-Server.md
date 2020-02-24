@@ -6,7 +6,6 @@ Credit for creating the server and contributing to this documentation goes to **
 ## Table of contents
 * [Requirements](#Requirements)
 * [Starting up the server](#Starting-up-the-server)
-* [Planning the flow of the experiment](#Planning-the-flow-of-the-experiment)
 * [The user interface](#The-user-interface)
 * [Creating configuration files for your experiment](#Creating-configuration-files-for-your-experiment)
 
@@ -27,8 +26,22 @@ If all the required packages are installed the server will run and you will be p
 1. Make sure you navigated to the correct path! **BCI_API\Server**
 2. Make sure you have a version of Python 3 installed on your machine and that it appears in the PATH system variable so that command prompt can access it.
 3. If you get an error message regarding a missing package, use **pip install package_name** to install it.
-4. If you manage to run the server but you see some gibberish as in the image below and not the output and prompt as in the image above then install PyCharm and open the BCI_API project. Then navigate to the directory BCI_API\Server\ and run the file Server.py (using the options and not via the 'Terminal').
+4. If you manage to run the server but instead of being presented with the API shown above you see some gibberish being outputted to the screen, the terminal is having a problem presenting ANSI characters - 
 ![](https://i.ibb.co/7C7YcfJ/Server-gibberish.png)
+
+**To solve the problem in the CMD terminal** you can install the **Ansicon** package that handles presentation of ANSI characters in the CMD terminal. 
+1. [Download ansicon](http://adoxa.altervista.org/ansicon/) (Or alternatively, clone the [ansicon repository](https://github.com/adoxa/ansicon) directly).
+2. Unzip the files to a permanent location. One such place could be inside BCI_API\Server - create a new folder called ansicon.
+3. Open CMD and navigate to the path where you have unzipped the files. Depending on the type of your machine (32 bit or 64 bit), navigate to x86 or x64, respectively. 
+```cmd
+C:\BCI_API\Server> cd ansicon
+C:\BCI_API\Server\ansicon> cd x64
+```
+4. Type `ansicon -i` to install.
+```cmd
+C:\BCI_API\Server\ansicon\x64> ansicon -i
+```
+
 
 ## The user interface
 **The server operates on a command line based user interface.**
