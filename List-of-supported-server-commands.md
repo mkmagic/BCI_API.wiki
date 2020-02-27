@@ -67,7 +67,7 @@ optional arguments:
 **_NetworkProtocol_** - Needs to be either **TCP** or **UDP**.  
 **_port_** - A port number to listen on.  
 
-For example:
+**For example:**
 ```
 Server> component EEG TX -h
 usage: Server.py component name TX [-h] transmissionName {TCP,UDP} port
@@ -82,6 +82,29 @@ optional arguments:
 
 Server> component EEG TX P300_Calculation UDP 5050
 ```
+
+**For a Receiver:**  
+`component name component_type transmitionName port`  
+**_transmitionName_** - The name of the existing **Communication Path** this component is going to be ascribed to.    
+**_port_** - A port number to listen on.  
+
+**For example:**  
+```
+Server> component Graphics RX -h
+usage: Server.py component name RX [-h] {P300_CALCULATION,STIMULUS} port
+
+positional arguments:
+  {P300_CALCULATION,STIMULUS}
+                        The name of the transmission to receive data from
+  port                  The port the component is listening on
+
+optional arguments:
+  -h, --help            show this help message and exit
+
+Server> component Graphics RX P300_CALCULATION 5019
+```
+
+
 
 # The Set Command
 To watch the explanatory video regarding this command [click here.](https://www.youtube.com/watch?v=xBIxHX5mFKs&list=PL9ih8XZGUM230L2IFWkTJxE5AI1E1fyD8&index=5)
