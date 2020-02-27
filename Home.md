@@ -13,5 +13,14 @@
 
     and more!
 
-## The BCI_API Server
+# The BCI_API Server
 To learn how you can set up and customize a personal server for your experiment using the BCI_API Server, [[click here.|The BCI_API Server]]
+
+## Python Client
+To learn how to communicate with the server using Python, [[click here.|Python server client]]
+
+## Matlab Client
+To learn how to communicate with the server using Matlab, [[click here.|Matlab server client]] 
+
+## Unity Client
+To learn how to communicate with the server using Unity, [[click here.|Unity server client]]
