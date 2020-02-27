@@ -16,7 +16,7 @@ Server>
 # Table of contents - Server Commands
 * [The `component` command](#The-component-command)
 * [The `.set` command](#The-set-command)
-* [The `server` command]
+* [The `server` command](#The-server-command)
 * [The `backdoor` command]
 * [The `.read` command]
 
@@ -166,4 +166,19 @@ Server> .set hostname
 10.0.0.2
 ```
 
+# The Server Command
+To watch the explanatory video regarding this command [click here.](https://www.youtube.com/watch?v=MUFJ3ACYLco&list=PL9ih8XZGUM230L2IFWkTJxE5AI1E1fyD8&index=6)
 
+**The `server` command is used to control the operation of the server. Below are the different commands that control the server's operation using the `server` command -** 
+   
+`server start` - opens all transmissions, or a specific one if specified (i.e. `server start P300_COMMUNICATION`).
+    
+`server restart` - restarts all transmissions, or a specific one if specified.    
+      
+`server close` - stops and closes all opened transmissions, or a specific one if specified.   
+
+`server structure` - displays the configuration of all communication paths, including Active / Not Active status of each communication path and the connectivity status of each component.     
+
+`server status communication_path_name` - displays on screen the logs for the communication path stated with communication_path_name. Use a Keyboard Interrupt (Ctrl + C) to stop the live logging.
+   
+`server control communication_path_name` - starts a command line interface that allows you to send messages through a specific communication path. Type in a message and press enter to send it to all of the receivers of that communication path. Use a Keyboard Interrupt (Ctrl + C) to stop the live message sending.
