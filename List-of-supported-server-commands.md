@@ -15,13 +15,15 @@ Server>
 
 # Table of contents - Server Commands
 * [The `component` command](#The-component-command)
-* [The `.set` command]
+* [The `.set` command](#The-set-command)
 * [The `server` command]
 * [The `backdoor` command]
 * [The `.read` command]
 
 # The component command
-The component command is the sole command that you will use to define the structure and flow of the different communication paths for you experiment, and is therefore a command that you are likely to use a lot. Recall from the explanation regarding [[planning the flow of the experiment |Planning a new experiment]] that you construct **Communication Paths** that are built out of a **Transmitter**, that sends data, and one or more **Receivers**, that receive the data from the Transmitter.
+To watch the explanatory video regarding this command [click here.](https://www.youtube.com/watch?v=05Wd5gF1F4U&list=PL9ih8XZGUM230L2IFWkTJxE5AI1E1fyD8&index=4)
+
+The component command is the sole command that you will use to define the structure and flow of the different communication paths for you experiment, and is therefore a command that you are likely to use a lot. Recall from the explanation regarding [[planning the flow of the experiment |Planning a new experiment]] that you construct **Communication Paths** that are built out of a **Transmitter**, that sends data, and one or more **Receivers**, that receive the data from the Transmitter (the video explaining this topic can be found [here](https://www.youtube.com/watch?v=tNxpwRC-oFA&list=PL9ih8XZGUM230L2IFWkTJxE5AI1E1fyD8&index=3)).
 
 **Transmitting** components will listen on a specific port, and whenever data is received on that port it will forward that data to all of the **Receivers** that are ascribed to the same **Communication Path**. The **Receiver** components are merely an address - an IP address and a port - that the server is going to forward data to.
 
@@ -80,3 +82,26 @@ optional arguments:
 
 Server> component EEG TX P300_Calculation UDP 5050
 ```
+
+# The Set Command
+To watch the explanatory video regarding this command [click here.](https://www.youtube.com/watch?v=xBIxHX5mFKs&list=PL9ih8XZGUM230L2IFWkTJxE5AI1E1fyD8&index=5)
+
+The Set Command, or the `.set` command, is used to set certain parameters for the server.  
+### The syntax for the command is a follows:
+`.set setting_name [additional parameters for setting]` 
+
+## There are two different settings you can set with this command -    
+### Logging  
+All outgoing and incoming communication gets documented by the server and saved to log files (that reside in BCI_API\Server\Logs). Every communication path has
+its own dedicated log file. It can log details in changing levels of verbosity for normal usage
+and debugging.
+these levels of logging are supported by the server:  
+**(-1)** None - Only exceptions will be logged  
+**(0)** Normal - Includes incoming data and basic server operations  
+**(1)** Extended - Includes outgoing data to each client  
+**(2)** Behavior - Includes more details on the server operations when handling clients  
+**(3)** Flow Event - Includes initiation and terminations of threads the server runs  
+**(4)** Algorithm - Includes algorithmic operations  
+
+To set the logging state of the server to one of the above options, use the `.set logging` command and then add the number of the logging level you want.  
+i.e. `.set logging 4` or `.set logging 0`
