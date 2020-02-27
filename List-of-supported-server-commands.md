@@ -17,8 +17,8 @@ Server>
 * [The `component` command](#The-component-command)
 * [The `.set` command](#The-set-command)
 * [The `server` command](#The-server-command)
-* [The `backdoor` command]
-* [The `.read` command]
+* [The `backdoor` command](#The-backdoor-command)
+* [The `.read` command](#The-read-command)
 
 # The component command
 To watch the explanatory video regarding this command [click here.](https://www.youtube.com/watch?v=05Wd5gF1F4U&list=PL9ih8XZGUM230L2IFWkTJxE5AI1E1fyD8&index=4)
@@ -182,3 +182,18 @@ To watch the explanatory video regarding this command [click here.](https://www.
 `server status communication_path_name` - displays on screen the logs for the communication path stated with communication_path_name. Use a Keyboard Interrupt (Ctrl + C) to stop the live logging.
    
 `server control communication_path_name` - starts a command line interface that allows you to send messages through a specific communication path. Type in a message and press enter to send it to all of the receivers of that communication path. Use a Keyboard Interrupt (Ctrl + C) to stop the live message sending.
+
+# The Backdoor Command
+To watch the explanatory video regarding this command [click here.](https://www.youtube.com/watch?v=4f2BV7HEhd8&list=PL9ih8XZGUM230L2IFWkTJxE5AI1E1fyD8&index=7)  
+
+The `backdoor` command is used to open / close the backdoor option of the server, that can allow the Server Remote Control GUI to connect to he server. Read more about the Server Remote Control here.    
+### The command's usage:
+`backdoor open port` - opens the backdoor option on a specific port.  
+`backdoor close` - closes the backdoor option. 
+
+# The Read Command
+To watch the explanatory video regarding this command [click here.](https://www.youtube.com/watch?v=KApTNdZvB3w&list=PL9ih8XZGUM230L2IFWkTJxE5AI1E1fyD8&index=8)
+
+the `.read` or `.r` command is used to read a set of commands from a `.config` file directly to the server. The server is then going to run each of the commands that appear in the file.  
+### The command's usage:
+`.read path_to_file` or `.r path_to_file` (The path can also be relative).
