@@ -12,7 +12,7 @@ Credit for creating the server and contributing to this documentation goes to **
 ## Requirements
 1. You'll need a version of Python 3 installed on your machine (the server was tested with 3.5, 3.6 and 3.7 - install a version up to 3.7). Make sure it appears in the PATH system variable so that command prompt can access it.
 If you install Python now, tick the 'Add to PATH' option:
-![](https://i.ibb.co/Hp6mjLp/Python-install-37.png)
+![](https://i.ibb.co/QKBJpm8/Python-install-37-32bit.png)
 2. You MUST make sure that no anti virus (such as Windows Defender Firewall) is blocking outgoing / incoming connections, otherwise you will not be able to send or receive messages on your machine!
 
 ## Starting up the server
