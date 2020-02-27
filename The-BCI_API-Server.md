@@ -10,7 +10,7 @@ Credit for creating the server and contributing to this documentation goes to **
 * [Creating configuration files for your experiment](#Creating-configuration-files-for-your-experiment)
 
 ## Requirements
-1. You'll need a version of Python 3 installed on your machine (the server was tested with 3.5, 3.6 and 3.7 but any version of Python 3 should be fine). Make sure it appears in the PATH system variable so that command prompt can access it.
+1. You'll need a version of Python 3 installed on your machine (the server was tested with 3.5, 3.6 and 3.7 - install a version up to 3.7). Make sure it appears in the PATH system variable so that command prompt can access it.
 If you install Python now, tick the 'Add to PATH' option:
 ![](https://i.ibb.co/HpH18XG/Python-install.png)
 2. You MUST make sure that no anti virus (such as Windows Defender Firewall) is blocking outgoing / incoming connections, otherwise you will not be able to send or receive messages on your machine!
