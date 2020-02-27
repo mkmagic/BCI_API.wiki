@@ -92,10 +92,12 @@ The Set Command, or the `.set` command, is used to set certain parameters for th
 
 ## There are two different settings you can set with this command -    
 ### Logging  
-All outgoing and incoming communication gets documented by the server and saved to log files (that reside in BCI_API\Server\Logs). Every communication path has
+All outgoing and incoming communication gets documented by the server and can be saved to log files (that reside in BCI_API\Server\Logs). Every communication path has
 its own dedicated log file. It can log details in changing levels of verbosity for normal usage
 and debugging.
-these levels of logging are supported by the server:  
+
+**these levels of logging are supported by the server:**
+
 **(-1)** None - Only exceptions will be logged  
 **(0)** Normal - Includes incoming data and basic server operations  
 **(1)** Extended - Includes outgoing data to each client  
@@ -105,3 +107,40 @@ these levels of logging are supported by the server:
 
 To set the logging state of the server to one of the above options, use the `.set logging` command and then add the number of the logging level you want.  
 i.e. `.set logging 4` or `.set logging 0`
+
+### Hostname
+The server's hostname parameter holds the IP Address of the machine the server runs on, and allows other machines to connect to the server using the hostname address.
+
+You should set the server's hostname to one that fits the networking arrangement of your lab. If you have an internal network that connects between your different machines (with a physical ETHERNET cable for example), you would want to use your ETHERNET IP address. If your machines are set on a WiFi connection, you'll want to use your wireless WiFi IP address.
+
+To find your computer's IP address you can use a terminal. In Windows, open CMD on the computer that is running the server and type in `ipconfig` -   
+```cmd
+Microsoft Windows [Version 10.0.18362.657]
+(c) 2019 Microsoft Corporation. All rights reserved.
+
+C:\Users\MY_LAB> ipconfig
+
+...
+Ethernet adapter Ethernet:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::ad33:1125:d292:e2bf%22
+   IPv4 Address. . . . . . . . . . . : 10.0.0.2
+   Subnet Mask . . . . . . . . . . . : 255.0.0.0
+   Default Gateway . . . . . . . . . :
+...
+```  
+
+You'll want to search for the **IPv4 Address** parameter. Once you have found it you have the IP Address of your computer to pass to the `.set hostname` command!
+
+**For example:**  
+`.set hostname 10.0.0.2`  
+`.set hostname 172.29.106.94`
+
+If you want to view what hostname is currently defined for your server simply type in `.set hostname` -
+```
+Server> .set hostname
+10.0.0.2
+```
+
+
