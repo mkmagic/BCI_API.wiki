@@ -24,7 +24,7 @@ To initialize a Transmitter object in python, create a Transmitter object and pa
 from Python_Client.Client import Transmitter
 
 GuiControlSender = Transmitter('10.0.0.1', # The server's IP
-                                5555, # A port to connect to
+                                9010, # A port to connect to
                                 'GUI Control Sender', # Object's name
                                 'UDP') # Protocol 
 ```
@@ -51,5 +51,47 @@ GuiControlSender.send('Hello everyone!')
 ```  
 The Transmitter object will automatically format the message with the current date and time and with the symbol signaling that the data is finished - **$@$** - at the end of the message.
 
-## Receiver objects
+## Receiver objects  
+Receiver objects are socket based objects that connect to the server and then listen for incoming data. Note that each instance of a Receiver object runs on a different [Thread](https://docs.python.org/3/library/threading.html), since it is listening constantly to the server. When data is received, The Receiver object feeds it to a user-written **Handler function** that is executed whenever data is received by that object.  
+### Setting up a Receiver
+Initializing a Receiver object is very similar to the way you initialize a Transmitter object -  
+```python
+from Python_Client.Client import Receiver
 
+P300_Surprise_Receiver = Receiver('10.0.0.1', # The server's IP
+                                9011, # A port to connect to
+                                'P300 Surprise Receiver', # Object's name
+                                'UDP') # Protocol 
+```  
+You connect the Receiver object to the server like we covered earlier -   
+```python
+P300_Surprise_Receiver.connect()
+```  
+
+To start listening in on the server for incoming data you use the **listen** method of the object. You must provide it with the name of a function that will act as the **Handler function** for the incoming data. The data is passed to the function as a tuple (time, data). For example:  
+```python
+from Python_Client.Client import Receiver
+
+def show(incoming_data): # Our Handler function to print the incoming data
+    print('The time the message was sent: ' + incoming_data[0])
+    print('The data is: ' + incoming_data[1])
+
+P300_Surprise_Receiver = Receiver('10.0.0.1',
+                                  9011,
+                                  'P300 Surprise Receiver',
+                                  'UDP')
+
+P300_Surprise_Receiver.connect() # Connect object to server
+
+P300_Surprise_Receiver.listen(show) # Listen for incoming messages
+```   
+After connecting the object to the server and sending a message to the appropriate communication path we get the following output:  
+```
+Sent:     2020-03-04 15:35:03.916887;P300 Surprise Receiver
+Received: 2020-03-04 15:35:12.413640; connection succeeded
+Connected to 10.0.0.1 : 9011
+The time the message was sent: 2020-03-04 15:35:06.621737
+The data is: Hello everyone!
+```
+ 
+ 
