@@ -7,7 +7,7 @@ Credit for creating the server and contributing to this documentation goes to **
 * [Requirements](#Requirements)
 * [Starting up the server](#Starting-up-the-server)
 * [The user interface](#The-user-interface)
-* [Creating configuration files for your experiment](#Creating-configuration-files-for-your-experiment)
+* [Creating communication paths ](#Creating communication paths )
 
 ## Requirements
 1. You'll need a version of Python 3 installed on your machine (the server was tested with 3.5, 3.6 and 3.7 - install a version up to 3.7). Make sure it appears in the PATH system variable so that command prompt can access it.
