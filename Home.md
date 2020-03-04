@@ -16,6 +16,9 @@
 # The BCI_API Server
 To learn how you can set up and customize a personal server for your experiment using the BCI_API Server, [[click here.|The BCI_API Server]]
 
+# The API
+To learn about the API used to communicate with the server, [[click here.|Communication API]] Or, alternatively, you can use one of the the following written modules to communicate with the server -  
+
 ## Python Client
 To learn how to communicate with the server using Python, [[click here.|Python server client]]
 
