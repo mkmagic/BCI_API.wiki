@@ -1,6 +1,10 @@
 # Introduction
 Python modules have been implemented for communicating with the server. They allow you to set up Transmitters / Receivers directly in your Python code files, allowing you to integrate communication with the server.
 
+This is useful for example in the following cases:
+* You have a gui or another code in Python that manages or controls the experiment.
+* You have a hardware component in your experiment that needs to talk with the server. In that case you can create a Python code to mediate this communication (e.g. EEG amplifier - server, eye tracker - server).
+
 # Getting started
 The code for the Python based API that is used to communicate with the server resides in **BCI_API/Python_Client**, mainly in the file Client.py.  
 To create Transmitter / Receiver objects for communicating with the server from python, you first must import the appropriate classes from Client.py - 
