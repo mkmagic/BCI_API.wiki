@@ -7,7 +7,7 @@ Credit for creating the server and contributing to this documentation goes to **
 * [Requirements](#Requirements)
 * [Starting up the server](#Starting-up-the-server)
 * [The user interface](#The-user-interface)
-* [Creating communication paths ](#Creating communication paths )
+* [Creating communication paths](#Creating-communication-paths)
 
 ## Requirements
 1. You'll need a version of Python 3 installed on your machine (the server was tested with 3.5, 3.6 and 3.7 - install a version up to 3.7). Make sure it appears in the PATH system variable so that command prompt can access it.
@@ -63,20 +63,9 @@ perform. For example:
 
 ![](https://i.ibb.co/Yh3XYBD/expecting-path.png)
 
-**Add explanation on list of commands!**
-
 ## Creating communication paths 
 At this point you need to create the communication paths between the server and the other components of your experiment (e.g. Matlab, Unity, Python) which may be running on the same computer as the server or another computer.
 
+First, go to [[this page| List of supported server commands]] to learn how to create communication paths using the server command line. 
 
-
-
-The server's interface can execute commands directly from a file, this is what the `.read` command
-does. This way you have the ability to write whatever recurring commands you need for the
-experiment into a file to be executed whenever needed. In addition, This allows for the creation of a configuration file where each argument (i.e. component) is defined in a single line of code, which makes input validation and documentation uncomplicated.
-
-To create a configuration file, simply type each command to be executed by the server on a separate line in a text file. You then must save the file with a **.config** extension at the end of it's name. When you want to execute the commands from the configuration file, feed the `.read` command the path of the configuration file and run the command, as shown here - 
-
-![](https://i.ibb.co/LxR3B77/config.png)
-
-Which will run the commands that appear in _CarGame.config_.
+Once you know what are the components in your experiment you can create a configuration file (.config) with all the communication paths instead of creating them one by one. Go [[here|Planning a new experiment]] to learn how to plan your experiment configuration and creating config files. 
