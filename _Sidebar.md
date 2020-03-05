@@ -9,6 +9,8 @@ Contents
 * [[Experiment planning | Planning a new experiment]]
 * [[Creating clients]]
    * [[Python client]]
+   * [[Matlab client]]
+   * [[Unity client]]
 * [[Troubleshooting| The BCI_API Server#Troubleshooting]]
    * [[The Server displaying gibberish| Troubleshooting server displaying gibberish ]]
 
