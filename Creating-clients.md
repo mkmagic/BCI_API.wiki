@@ -1,4 +1,3 @@
-# The API
 To learn how to use the API to communicate with the server, [[click here.|Communication API]] Or, alternatively, you can use one of the the following written modules to communicate with the server -  
 
 ## Python Client
