@@ -6,6 +6,7 @@ Contents
    * [[The user interface | The BCI_API Server#The user interface]]
    * [[Creating communication paths | The BCI_API Server#Creating communication paths ]]
 * [[Server commands | List of supported server commands]]
+* [[Experiment planning | Planning a new experiment]]
 * [[Troubleshooting| The BCI_API Server#Troubleshooting]]
    * [[The Server displaying gibberish| Troubleshooting server displaying gibberish ]]
 
