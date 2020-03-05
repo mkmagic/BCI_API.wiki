@@ -20,7 +20,7 @@ Also check out [[this set of short youtube clips | https://www.youtube.com/playl
 Otherwise, you can jump to one of these steps:
 
 1. [[Setting up the server | The BCI_API Server]]
-2. [[Setting the communication paths]]
+2. [[Creating communication paths| The BCI_API Server#Creating-communication-paths]]
 3. [[Creating clients]]
 
 Use the sidebar to help you navigate through this wiki. 
