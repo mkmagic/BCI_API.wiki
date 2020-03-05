@@ -68,4 +68,4 @@ At this point you need to create the communication paths between the server and 
 
 First, go to [[this page| List of supported server commands]] to learn how to create communication paths using the server command line. 
 
-Once you know what are the components in your experiment you can create a configuration file (.config) with all the communication paths instead of creating them one by one. Go [[here|Planning a new experiment]] to learn how to plan your experiment configuration and creating config files. 
+Once you know what are the components in your experiment you can create a configuration file (.config) with all the communication paths instead of creating them one by one. Go [[here|Planning a new experiment]] to learn how to plan your experiment's configuration and how to create config files. 
