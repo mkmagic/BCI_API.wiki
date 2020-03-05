@@ -9,7 +9,7 @@
     * Matlab
     * Unity
     * EEG
-    * Eye Tracking Equipment
+    * Eye tracking equipment
 
     and more!
 
