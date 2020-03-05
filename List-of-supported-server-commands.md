@@ -31,7 +31,7 @@ The component command is the sole command that you will use to define the struct
 Running the component command is going to create a **Component** object, that has the following attributes:
 * It is either a **Transmitter** or a **Receiver**.
 * It is ascribed to a **Communication Path**.
-* It is set to to listen for a connection on a specific **Port**.
+* It is set to listen for a connection on a specific **Port**.
 * It has a network protocol set - either **TCP** or **UDP**.
 
 ### The syntax for the command is as follows:
@@ -62,8 +62,8 @@ optional arguments:
 ```
 ### The syntax then depends on the component's type:  
 **For a Transmitter**  
-`component name component_type transmitionName NetworkProtocol port`  
-**_transmitionName_** - The name for the new **Communication Path** to be created (Note - you always first define a Transmitter and only then Receivers for that communication path!)  
+`component name component_type transmissionName NetworkProtocol port`  
+**_transmissionName_** - The name for the new **Communication Path** to be created (Note - you always first define a Transmitter and only then Receivers for that communication path!)  
 **_NetworkProtocol_** - Needs to be either **TCP** or **UDP**.  
 **_port_** - A port number to listen on.  
 
@@ -84,8 +84,8 @@ Server> component EEG TX P300_Calculation UDP 5050
 ```
 
 **For a Receiver:**  
-`component name component_type transmitionName port`  
-**_transmitionName_** - The name of the existing **Communication Path** this component is going to be ascribed to.    
+`component name component_type transmissionName port`  
+**_transmissionName_** - The name of the existing **Communication Path** this component is going to be ascribed to.    
 **_port_** - A port number to listen on.  
 
 **For example:**  
@@ -154,7 +154,7 @@ Ethernet adapter Ethernet:
 ...
 ```  
 
-You'll want to search for the **IPv4 Address** parameter. Once you have found it you have the IP Address of your computer to pass to the `.set hostname` command!
+You'll want to search for the **IPv4 Address** parameter. Once you have found it you have the IP Address of your computer to pass to the `.set hostname` command.
 
 **For example:**  
 `.set hostname 172.29.106.94`   
@@ -171,11 +171,11 @@ To watch the explanatory video regarding this command [click here.](https://www.
 
 **The `server` command is used to control the operation of the server. Below are the different commands that control the server's operation using the `server` command -** 
    
-`server start` - opens all transmissions, or a specific one if specified (i.e. `server start P300_COMMUNICATION`).
+`server start` - opens all communication paths, or a specific one if specified (i.e. `server start P300_COMMUNICATION`).
     
-`server restart` - restarts all transmissions, or a specific one if specified.    
+`server restart` - closes and reopens all communication paths, or a specific one if specified.    
       
-`server close` - stops and closes all opened transmissions, or a specific one if specified.   
+`server close` - stops and closes all open communication paths, or a specific one if specified.   
 
 `server structure` - displays the configuration of all communication paths, including Active / Not Active status of each communication path and the connectivity status of each component.     
 
