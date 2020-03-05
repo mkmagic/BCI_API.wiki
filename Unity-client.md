@@ -15,7 +15,7 @@ The NMS Manager allows you to create Transmitter / Receiver GameObjects with eas
 ## Creating a Transmitter GameObject
 Transmitter GameObjects connect automatically to the server at the start of the game (via a [TCP Handshake](https://en.wikipedia.org/wiki/Transmission_Control_Protocol#Connection_establishment)), and can then be used to send data to the server. Recall that the server is going to forward the data to all connected Receivers on that communication path.
 
-A **Transmitter** GameObject is merely an Empty GameObject that has a **Transmitter** Script attached to it - either a TCP Protocol Script or a UDP Protocol Script. The NMS manager allows us to create these transmitting objects with a few simple steps:
+A **Transmitter** GameObject is merely an empty GameObject that has a **Transmitter** Script attached to it - either a TCP Protocol Script or a UDP Protocol Script. The NMS manager allows us to create these transmitting objects with a few simple steps:
 
 1. Create a new GameObject or select an existing one. The NMS Manager will create a Transmitter object as a **child** of the GameObject you have selected.
 2. Open the NMS Manager Tool - [Window\NMS Manager].
