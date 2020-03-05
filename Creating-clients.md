@@ -10,4 +10,8 @@ To learn how to communicate with the server using Matlab, [[click here.|Matlab c
 To learn how to communicate with the server using Unity, [[click here.|Unity client]]
 
 ## Other clients - how to communicate with the server
-In order to make the server support as many components as possible, we have defined a Socket based API. The API defines that every message is sent in the following format ′[Timestamp];[Data]$@$′. To start communicating with the server, a component needs to first send a timestamp with empty data, that is used in order to open a new communication and for temporal synchronization. Any component following this API can send and receive data in an experiment.
+In order to make the server support as many components as possible, we have defined a Socket based API. The API defines that every message is sent in the following format:
+
+[Timestamp];[Data]$@$
+
+To start communicating with the server, a component needs to first send a timestamp with empty data, that is used in order to open a new communication and for temporal synchronization. Any component following this API can send and receive data in an experiment.
