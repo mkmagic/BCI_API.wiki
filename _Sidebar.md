@@ -12,5 +12,5 @@ Contents
    * [[Matlab client]]
    * [[Unity client]]
 * [[Troubleshooting| The BCI_API Server#Troubleshooting]]
-   * [[The Server displaying gibberish| Troubleshooting server displaying gibberish ]]
+   * [[Server displays gibberish| Troubleshooting server displaying gibberish ]]
 
