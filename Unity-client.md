@@ -23,7 +23,7 @@ A **Transmitter** GameObject is merely an empty GameObject that has a **Transmit
 4. Insert the necessary parameters - select the desired protocol (TCP \ UDP), insert the server's Host (IP) Address and the port to connect to (according to the communication paths you have defined in your server's structure). 
 5. Click **create**. A GameObject calls NmsTransmitter will be created as a child of the GameObject you selected in stage 1.   
 
-## Using the Transmitter object
+## Using the Transmitter GameObject
 When you run your Unity project, all network components will automatically try to connect to the server, and will print an error if they fail. **So be sure the server is running and that communication paths have been set up before you run your Unity project!**
 
 To send messages to the server using the NmsTransmitter object, you can use the **sendMessage** function of the class NmsTcpTransmitter / NmsUdpTransmitter that is attached to your NmsTransmitter object. The function takes a **msg** argument that is of type **NmsProtocolHandler.NmsMessage** and sends it to the server using the hostname and port that are defined in the script's parameters.  
@@ -44,8 +44,34 @@ GameObject.Find("NmsTransmitter").GetComponent<NmsUdpTransmitter>().sendMessage(
 **Note:** it is advised that instead of searching directly for "NmsTransmitter" you instead find its parent object and then search its children, as you may have multiple NmsTransmitter objects spanning your project. Alternatively, you can change the name of the NmsTransmitter GameObject to whatever you want, and give each transmitter a unique name.
 
 ## Creating a Receiver GameObject
-Receiver GameObjects connect automatically to the server at the start of the game (via a [TCP Handshake](https://en.wikipedia.org/wiki/Transmission_Control_Protocol#Connection_establishment)), and then listen for messages from the server. Whenever a message is received, a user-defined **Handler** function is executed on the data that was received (using [threading](https://docs.microsoft.com/en-us/dotnet/api/system.threading.thread?view=netframework-4.8)).
+Receiver GameObjects connect automatically to the server at the start of the game (via a [TCP Handshake](https://en.wikipedia.org/wiki/Transmission_Control_Protocol#Connection_establishment)), and then listen for messages from the server. Whenever a message is received, a user-defined **Message Handler** function is executed on the data that was received (using [threading](https://docs.microsoft.com/en-us/dotnet/api/system.threading.thread?view=netframework-4.8)).
 
-To create a Receiver GameObject follow the exact steps detailed for [creating a Transmitter GameObject](#Creating-a-Transmitter-GameObject)
+To create a Receiver GameObject follow the exact steps detailed for [creating a Transmitter GameObject](#Creating-a-Transmitter-GameObject), but instead of selecting a "Transmitter" make sure you select "Receiver" at the top. In addition to that you must select a GameObject that has a [Message Handler script](#Creating-Message-Handler-Scripts) attached to it (using the tiny circle to open a selection box) - 
 
+![](https://i.ibb.co/BLLcyqX/receiver.png)
 
+## Creating Message Handler Scripts
+Message Handler scripts are scripts that inherit from the **MessageHandler** class and have an overriding function called **Proccess** that take an argument that is of type **NmsProtocolHandler.NmsMessage**. After attaching the specific Message Handler script you have built to a GameObject, that GameObject will become a MessageHandler GameObject and you'll be able to select it in the NMS Manager window when creating a Receiver GameObject.
+
+**For example:**  
+We have created a GameObject called MessageHandler that has a script called DebugMessageHandler.cs attached to it - 
+![](https://i.ibb.co/RCb1VHf/messagehandler.png)  
+
+Let's examine the DebugMessageHandler.cs script:  
+```c#
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.UI;
+
+public class DebugMessageHandler : MessageHandler // Inherit from MessageHandler
+{
+
+	public override void Proccess(NmsProtocolHandler.NmsMessage message) // Override the Proccess function
+	{
+		Debug.Log (message.Message); // Print the data to the console 
+	}
+}
+
+```
+**Note:** use the .Message attribute of objects of type NmsProtocolHandler.NmsMessage to get the data in string format.
