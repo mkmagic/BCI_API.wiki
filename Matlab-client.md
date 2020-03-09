@@ -88,7 +88,7 @@ You might want to set up a communication object that will be used for checking i
 To check if data has been received for some MsgClient object, use the **listenAsync** method. **Make sure you defined the object to a continuous listening mode when [creating it](#Creating-a-MsgClient-object)!** The **listenAsync** returns data in string format if some data has been received, and 0 otherwise.
 
 **For example:**
-Inside the ScopeCallback function of our Simulink model we check to see if data has been received, and use if so we print it to the screen - 
+Inside the ScopeCallback function of our Simulink model we check to see if data has been received, and if so we print it to the screen - 
 ```Matlab
 import MsgClient.*
 ReceiverObj = MsgClient('10.0.0.1', 6666, 'EEG monitor receiver', 1); % Define a Receiver object that will read data asynchronously 
