@@ -43,4 +43,9 @@ GameObject.Find("NmsTransmitter").GetComponent<NmsUdpTransmitter>().sendMessage(
 
 **Note:** it is advised that instead of searching directly for "NmsTransmitter" you instead find its parent object and then search its children, as you may have multiple NmsTransmitter objects spanning your project. Alternatively, you can change the name of the NmsTransmitter GameObject to whatever you want, and give each transmitter a unique name.
 
+## Creating a Receiver GameObject
+Receiver GameObjects connect automatically to the server at the start of the game (via a [TCP Handshake](https://en.wikipedia.org/wiki/Transmission_Control_Protocol#Connection_establishment)), and then listen for messages from the server. Whenever a message is received, a user-defined **Handler** function is executed on the data that was received (using [threading](https://docs.microsoft.com/en-us/dotnet/api/system.threading.thread?view=netframework-4.8)).
+
+To create a Receiver GameObject follow the exact steps detailed for [creating a Transmitter GameObject](#Creating-a-Transmitter-GameObject)
+
 
