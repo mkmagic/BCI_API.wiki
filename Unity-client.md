@@ -21,3 +21,26 @@ A **Transmitter** GameObject is merely an empty GameObject that has a **Transmit
 2. Open the NMS Manager Tool - [Window\NMS Manager].
 3. At the top of the NMS Manager, select the **Transmitter** option.
 4. Insert the necessary parameters - select the desired protocol (TCP \ UDP), insert the server's Host (IP) Address and the port to connect to (according to the communication paths you have defined in your server's structure). 
+5. Click **create**. A GameObject calls NmsTransmitter will be created as a child of the GameObject you selected in stage 1.   
+
+## Using the Transmitter object
+When you run your Unity project, all network components will automatically try to connect to the server, and will print an error if they fail. **So be sure the server is running and that communication paths have been set up before you run your Unity project!**
+
+To send messages to the server using the NmsTransmitter object, you can use the **sendMessage** function of the class NmsTcpTransmitter / NmsUdpTransmitter that is attached to your NmsTransmitter object. The function takes a **msg** argument that is of type **NmsProtocolHandler.NmsMessage** and sends it to the server using the hostname and port that are defined in the script's parameters.  
+
+An example of using the NmsTransmitter object can be seen here:  
+```c#
+using System.Collections;
+using UnityEngine;
+
+...
+
+// Create a message - with the data being 'hello'
+NmsProtocolHandler.NmsMessage Hello = new NmsProtocolHandler.NmsMessage("Hello"); 
+// Find our NmsTransmitter Object, then using the NmsUdpTransmitter component send our message.
+GameObject.Find("NmsTransmitter").GetComponent<NmsUdpTransmitter>().sendMessage(Hello);
+```  
+
+**Note:** it is advised that instead of searching directly for "NmsTransmitter" you instead find its parent object and then search its children, as you may have multiple NmsTransmitter objects spanning your project. Alternatively, you can change the name of the NmsTransmitter GameObject to whatever you want, and give each transmitter a unique name.
+
+
