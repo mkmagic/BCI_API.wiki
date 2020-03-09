@@ -2,6 +2,13 @@
 The code for the Unity client resides in the folder **BCI_API\Unity_Client**. If you want to use the Unity client in your Unity project, import the **BCI_API\Unity_Client\Resources** folder to your project's Assets folder.  
 The scripts are written in C# and have been tested on **Unity version 2017.3.1** - but should also work on newer versions of Unity.
 
+
+* [Getting started](#Getting_started)
+* [Creating a Transmitter GameObject](#Creating_a_Transmitter_GameObject)
+* [Using the Transmitter GameObject](#Using_the_Transmitter_GameObject)
+* [Creating a Receiver GameObject](#Creating_a_Receiver_GameObject)
+* [Creating Message Handler Scripts](#Creating_Message_Handler_Scripts)
+
 # Getting started
 After you have imported the **Resources** folder to your project's **Assests** folder, you'll be able to use the **NMS Manager** tool (which stands for Network Management System).  
 
