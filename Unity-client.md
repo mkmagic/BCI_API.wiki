@@ -55,6 +55,7 @@ Message Handler scripts are scripts that inherit from the **MessageHandler** cla
 
 **For example:**  
 We have created a GameObject called MessageHandler that has a script called DebugMessageHandler.cs attached to it - 
+
 ![](https://i.ibb.co/RCb1VHf/messagehandler.png)  
 
 Let's examine the DebugMessageHandler.cs script:  
