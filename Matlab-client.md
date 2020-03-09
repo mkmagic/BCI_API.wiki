@@ -21,7 +21,7 @@ When initiating a MsgClient object you must provide it with parameters:
 1. The server's host (IP address) in string format.
 2. A port number to connect to (according to your defined communication paths)
 3. A name for the object in string format
-4. (optional) A Boolean signaling whether the object should read data [asynchronously](https://www.mathworks.com/help/matlab/matlab_external/readasyncmode.html) manually or continuously - 1 for continuous, 0 for manual. If none is specified the data will be read manually (i.e. there will be no support for asynchronous listening to the server).
+4. (optional) A Boolean signaling whether the object should read data [asynchronously](https://www.mathworks.com/help/matlab/matlab_external/readasyncmode.html) manually or continuously - 1 for continuous, 0 for manual. If none is specified the data will be read manually (i.e. there will be no support for [asynchronous listening to the server](#Checking-if-data-is-received-or-reading-data-asynchronously)).
 
 **For example:**
 ```Matlab
@@ -82,7 +82,7 @@ ListenerObj.listen(@startMonitor); % Pass the handle for startMonitor
 
 When data is received the **startMonitor** function will be called, and until then no the execution of the code will be paused. 
 
-## Checking if data is received / reading data asynchronously  
+## Checking if data is received or reading data asynchronously  
 You might want to set up a communication object that will be used for checking if data is received at a set interval of time and collect any data it finds. One implementation of this idea could be to check for data every time a scope callback function is called from a Simulink model. Using this method will allow you to simulate threading in Matlab. 
 
 To check if data has been received for some MsgClient object, use the **listenAsync** method. **Make sure you defined the object to a continuous listening mode when [creating it](#Creating-a-MsgClient-object)!** The **listenAsync** returns data in string format if some data has been received, and 0 otherwise.
