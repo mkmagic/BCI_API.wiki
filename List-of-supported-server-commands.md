@@ -188,7 +188,7 @@ To watch the explanatory video regarding this command [click here.](https://www.
 
 The `backdoor` command is used to open / close the backdoor option of the server, that can allow the Server Remote Control GUI to connect to the server. Read more about the Server Remote Control [[here|Server Remote Control]].    
 ### The command's usage:
-`backdoor open port` - opens the backdoor option on a specific port.  
+`backdoor open port_number` - opens the backdoor option on a specific port.  
 `backdoor close` - closes the backdoor option. 
 
 # The Read Command
