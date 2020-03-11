@@ -6,7 +6,7 @@ Contents
    * [[The user interface | The BCI_API Server#The user interface]]
    * [[Creating communication paths | The BCI_API Server#Creating communication paths ]]
 * [[Server commands | List of supported server commands]]
-* [[Server Remote Control | Server Remote Control]]
+* [[Server GUI | Server Remote Control]]
 * [[Experiment planning | Planning a new experiment]]
 * [[Creating clients]]
    * [[Python client]]
