@@ -31,7 +31,7 @@ A **Transmitter** GameObject is merely an empty GameObject that has a **Transmit
 5. Click **create**. A GameObject called NmsTransmitter will be created as a child of the GameObject you selected in stage 1.   
 
 ## Using the Transmitter GameObject
-When you run your Unity project, all network components will automatically try to connect to the server, and will print an error if they fail. **So be sure the server is running and that communication paths have been set up before you run your Unity project!**
+When you run your Unity project, all network components will automatically try to connect to the server, and will print an error if they fail. **So be sure the server is running and was started (by executing "server start") and that communication paths have been set up before you run your Unity project!**
 
 To send messages to the server using the NmsTransmitter object, you can use the **sendMessage** function of the class NmsTcpTransmitter / NmsUdpTransmitter that is attached to your NmsTransmitter object. The function takes a **msg** argument that is of type **NmsProtocolHandler.NmsMessage** and sends it to the server using the hostname and port that are defined in the script's parameters.  
 
