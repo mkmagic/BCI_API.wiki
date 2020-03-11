@@ -1,5 +1,5 @@
 # Introduction  
-**Note - The Matlab client should be used in Matlab R2015**  
+Note - The Matlab client was tested with Matlab R2015 but will probably also work with later versions.
 
 The Matlab client resides in **BCI_API\Matlab_Client** in the file **MsgClient.m**. It contains a                                                                                                                                                                                                                                                                                                                                                                                                                                                                           class called MsgClient that is used to create objects that communicate with the server. The same class is used to create Transmitter and Receiver objects. 
 
