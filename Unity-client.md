@@ -28,7 +28,7 @@ A **Transmitter** GameObject is merely an empty GameObject that has a **Transmit
 2. Open the NMS Manager Tool - [Window\NMS Manager].
 3. At the top of the NMS Manager, select the **Transmitter** option.
 4. Insert the necessary parameters - select the desired protocol (TCP \ UDP), insert the server's Host (IP) Address and the port to connect to (according to the communication paths you have defined in your server's structure). 
-5. Click **create**. A GameObject calls NmsTransmitter will be created as a child of the GameObject you selected in stage 1.   
+5. Click **create**. A GameObject called NmsTransmitter will be created as a child of the GameObject you selected in stage 1.   
 
 ## Using the Transmitter GameObject
 When you run your Unity project, all network components will automatically try to connect to the server, and will print an error if they fail. **So be sure the server is running and that communication paths have been set up before you run your Unity project!**
