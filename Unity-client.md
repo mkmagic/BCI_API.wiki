@@ -51,9 +51,9 @@ GameObject.Find("NmsTransmitter").GetComponent<NmsUdpTransmitter>().sendMessage(
 **Note:** it is advised that instead of searching directly for "NmsTransmitter" you instead find its parent object and then search its children, as you may have multiple NmsTransmitter objects spanning your project. Alternatively, you can change the name of the NmsTransmitter GameObject to whatever you want, and give each transmitter a unique name.
 
 ## Creating a Receiver GameObject
-Receiver GameObjects connect automatically to the server at the start of the game (via a [TCP Handshake](https://en.wikipedia.org/wiki/Transmission_Control_Protocol#Connection_establishment)), and then listen for messages from the server. Whenever a message is received, a user-defined **Message Handler** function is executed on the data that was received (using [threading](https://docs.microsoft.com/en-us/dotnet/api/system.threading.thread?view=netframework-4.8)).
+Receiver GameObjects connect automatically to the server at the start of the game (via a [TCP Handshake](https://en.wikipedia.org/wiki/Transmission_Control_Protocol#Connection_establishment)), and then listen to messages from the server. Whenever a message is received, a user-defined **Message Handler** function is executed on the data ??? that was received (using [threading](https://docs.microsoft.com/en-us/dotnet/api/system.threading.thread?view=netframework-4.8)).
 
-To create a Receiver GameObject follow the exact steps detailed for [creating a Transmitter GameObject](#Creating-a-Transmitter-GameObject), but instead of selecting a "Transmitter" make sure you select "Receiver" at the top. In addition to that you must select a GameObject that has a [Message Handler script](#Creating-Message-Handler-Scripts) attached to it (using the tiny circle to open a selection box) - 
+To create a Receiver GameObject follow the exact steps detailed for [creating a Transmitter GameObject](#Creating-a-Transmitter-GameObject), but instead of selecting a "Transmitter" make sure you select "Receiver" at the top. In addition, you must select a GameObject that has a [Message Handler script](#Creating-Message-Handler-Scripts) attached to it (using the tiny circle to open a selection box) - 
 
 ![](https://i.ibb.co/BLLcyqX/receiver.png)
 
