@@ -157,7 +157,7 @@ Ethernet adapter Ethernet:
 You'll want to search for the **IPv4 Address** parameter. Once you have found it you have the IP Address of your computer to pass to the `.set hostname` command.
 
 **For example:**  
-`.set hostname 172.29.106.94`   
+`.set hostname 143.75.7.77`   
 `.set hostname 10.0.0.2`  
 
 If you want to view what hostname is currently defined for your server simply type in `.set hostname` -
