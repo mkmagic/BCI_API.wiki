@@ -1,8 +1,6 @@
 # Creating a custom communication server for your experiment
 In order to build an experiment that combines various measuring instruments and different software, communication paths between the components need to be set up and allow for fast and safe data transfer. In order to achieve that, you can use the custom Server API that will allow you to construct and manage communication paths between components with ease.
 
-Credit for creating the server and contributing to this documentation goes to **Lotan Levy** and **Yoav Hayun** under the supervision of **Hadar Levi Aharoni** from the Hebrew University of Jerusalem.
-
 ## Table of contents
 * [Requirements](#Requirements)
 * [Starting up the server](#Starting-up-the-server)
