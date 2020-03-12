@@ -58,7 +58,7 @@ To create a Receiver GameObject follow the exact steps detailed for [creating a 
 ![](https://i.ibb.co/BLLcyqX/receiver.png)
 
 ## Creating Message Handler Scripts
-Message Handler scripts are scripts that inherit from the **MessageHandler** class and have an overriding function called **Proccess** that take an argument that is of type **NmsProtocolHandler.NmsMessage**. After attaching the specific Message Handler script you have built to a GameObject, that GameObject will become a MessageHandler GameObject and you'll be able to select it in the NMS Manager window when creating a Receiver GameObject.
+Message Handler scripts are scripts that inherit from the **MessageHandler** class. They have an overriding function called **Proccess** that take an argument of type **NmsProtocolHandler.NmsMessage**. After attaching the specific Message Handler script you have built to a GameObject, that GameObject will become a MessageHandler GameObject and you'll be able to select it in the NMS Manager window when creating a Receiver GameObject.
 
 **For example:**  
 We have created a GameObject called MessageHandler that has a script called DebugMessageHandler.cs attached to it - 
