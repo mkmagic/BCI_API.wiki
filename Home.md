@@ -2,6 +2,8 @@
 ### This is the official repository for the BCI API project, which is aimed at developing tools for easy construction of psychophysical experiments that combine different software and measuring instruments.
 
 ***
+Credit for creating the server and contributing to this documentation goes to **Lotan Levy** and **Yoav Hayun** under the supervision of **Hadar Levi Aharoni** from the lab of Prof. Naftali Tishby at the Hebrew University of Jerusalem.
+
 ## What you'll learn in this Wiki
 * How to run and configure a simple server for handling multiple components that need to talk with one another during the experiment. 
 * How to build a custom experiment using different instruments and coding languages such as:
