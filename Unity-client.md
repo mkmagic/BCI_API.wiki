@@ -65,7 +65,7 @@ public class TestTransmitter : MonoBehaviour {
 using System.Collections;
 using UnityEngine;
 
-public class SendTestMessages : MonoBehaviour {
+public class TestTransmitter : MonoBehaviour {
 
 	// Use this for initialization
 	void Start () {
@@ -85,7 +85,7 @@ public class SendTestMessages : MonoBehaviour {
 }
 ```  
 
-4. Now you can run and start the server and the [[gui| ]], then run the Unity game. When you press a key while in the Unity game you should see the message in the server's gui.
+4. Now you can run and start the server and the [[gui|Server Remote Control]], then run the Unity game. When you press a key while in the Unity game you should see the message in the server's gui.
 
 
 **Note:** it is advised that instead of searching directly for "NmsTransmitter" you instead find its parent object and then search its children, as you may have multiple NmsTransmitter objects spanning your project. Alternatively, you can change the name of the NmsTransmitter GameObject to whatever you want, and give each transmitter a unique name.
