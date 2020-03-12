@@ -35,18 +35,58 @@ When you run your Unity project, all network components will automatically try t
 
 To send messages to the server using the NmsTransmitter object, you can use the **sendMessage** function of the class NmsTcpTransmitter / NmsUdpTransmitter that is attached to your NmsTransmitter object. The function takes a **msg** argument that is of type **NmsProtocolHandler.NmsMessage** and sends it to the server using the hostname and port that are defined in the script's parameters.  
 
-An example of using the NmsTransmitter object can be seen here:  
+For example, you can follow these steps:
+
+1. Select the GameObject you have created above and under the "Inspector" tab select "Add Component" -> "New Script" -> Fill in a name for the script (e.g. TestTransmitter) -> Click "Create and Add".
+2. Double click on the name of the script and the script will open in a separate window (depending on the editor defined in your Unity installation).
+
+The script will look similar to this:
 ```c#
 using System.Collections;
 using UnityEngine;
 
-...
+public class TestTransmitter : MonoBehaviour {
 
-// Create a message - with the data being 'hello'
-NmsProtocolHandler.NmsMessage Hello = new NmsProtocolHandler.NmsMessage("Hello"); 
-// Find our NmsTransmitter Object, then using the NmsUdpTransmitter component send our message.
-GameObject.Find("NmsTransmitter").GetComponent<NmsUdpTransmitter>().sendMessage(Hello);
+	// Use this for initialization
+	void Start () {
+		
+	}
+	
+	// Update is called once per frame
+	void Update () {
+		
+	}
+}
 ```  
+
+3. If you want, for example, to make the object send a message to the server each time a key is pressed in the game, insert the following code under the Update function:
+
+```c#
+using System.Collections;
+using UnityEngine;
+
+public class SendTestMessages : MonoBehaviour {
+
+	// Use this for initialization
+	void Start () {
+		
+	}
+	
+	// Update is called once per frame
+	void Update () {
+		if (Input.anyKeyDown) {
+			// Create a message - with the data being 'hello'
+			NmsProtocolHandler.NmsMessage Hello = new NmsProtocolHandler.NmsMessage("Hello"); 
+			// Find our NmsTransmitter Object, then using the NmsUdpTransmitter component send our message.
+			GameObject.Find("NmsTransmitter").GetComponent<NmsTcpTransmitter>().sendMessage(Hello);
+		}
+
+	}
+}
+```  
+
+4. Now you can run and start the server and the [[gui| ]], then run the Unity game. When you press a key while in the Unity game you should see the message in the server's gui.
+
 
 **Note:** it is advised that instead of searching directly for "NmsTransmitter" you instead find its parent object and then search its children, as you may have multiple NmsTransmitter objects spanning your project. Alternatively, you can change the name of the NmsTransmitter GameObject to whatever you want, and give each transmitter a unique name.
 
